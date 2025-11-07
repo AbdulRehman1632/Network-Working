@@ -28,13 +28,12 @@ const CustomNav = () => {
   const toggleSolutions = () => setOpenSolutions((prev) => !prev);
 
   const solutionLinks = [
+    { label: "Artificial Intelligence & Automation", path: "/aiautomation" },
     { label: "Logo Design", path: "/logodesign" },
     { label: "Website Design & Development", path: "/websiteDesignAndDevelopment" },
-    { label: "Branding", path: "/branding" },
-    { label: "Ecommerce Website Design", path: "/ecommerceWebsiteDesign" },
-    { label: "Web Application", path: "/webApplication" },
-    { label: "WordPress Development", path: "/wordpress" },
-   
+    { label: "Digital Marketing", path: "/digitalMarketing" },
+    // { label: "SEO (Search Engine Optimization)", path: "/seo" },
+    { label: "Creative Production & Animation", path: "/creativeproduction" },
   ];
 
   useEffect(() => {
@@ -103,6 +102,7 @@ const CustomNav = () => {
                 <NavLink  style={{ color: "white", textDecoration: "none" }}>
               Services
             </NavLink>
+
               </Button>
 
               <Collapse

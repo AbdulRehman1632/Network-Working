@@ -8,8 +8,7 @@ import TikTokIcon from "@mui/icons-material/MusicNote";
 export const footerData = [
   {
     // heading: "LOGO",
-    image: "/assets/images/logo.png",
-    para: "Best services for your online store growth.",
+    para: "At AI Crew, we believe in quality work and making ideas happen with the expertise of creative minds.",
   },
   {
     heading: "Explore",
@@ -18,33 +17,25 @@ export const footerData = [
       { label: "Pricing", path: "/Pricing" },
       { label: "Portfolio", path: "/Portfolio" },
       { label: "Contact", path: "/Contact" },
-      // { label: "About Us", path: "/AboutUs" },
-      // { label: "Contact Us", path: "/ContactUs" },
-      // { label: "Privacy Policy", path: "/PrivacyPolicy" },
-      // { label: "Terms and Conditions", path: "/Terms" },
+  
     ],
   },
   {
     heading: "Services",
     links: [
-     { label: "Logo Design", path: "/logodesign" },
-    { label: "Website Design & Development", path: "/websiteDesignAndDevelopment" },
-    { label: "Branding", path: "/branding" },
-    { label: "Ecommerce Website Design", path: "/ecommerceWebsiteDesign" },
-    { label: "Web Application", path: "/webApplication" },
-    { label: "WordPress Development", path: "/wordpress" },
+     { label: "Branding & Logo Design", path: "/BrandingAndlogodesign" },
+    { label: "Website Development", path: "/websiteDevelopment" },
+    { label: "Digital Marketing", path: "/digital marketing" },
+    { label: "AI Generated Video", path: "/Aivideo" },
+    { label: "AI generated Ads", path: "/AIAds" },
     ],
   },
 
  {
   heading: "Contact Us",
   links: [
-    {
-      label: "615 8th St, San Fernando",
-      path: "https://www.google.com/maps/search/?api=1&query=615+8th+St,+San+Fernando,+CA+91340,+United+States"
-    },
     { label: "+1 (808) 301-4984", path: "tel:+18083014984" },
-    { label: "info@designbyshopify.com", path: "https://mail.google.com/mail/?view=cm&to=info@designbyshopify.com" },
+    { label: "devdrip0@gmail.com", path: "https://mail.google.com/mail/?view=cm&to=info@designbyshopify.com" },
   ],
 }
 ]
@@ -88,3 +79,14 @@ export const footerData = [
     },
   ];
   
+
+  const solutionLinks = [
+    { label: "Artificial Intelligence & Automation", path: "/logodesign" },
+    { label: "Logo Design", path: "/logodesign" },
+    { label: "Website Design & Development", path: "/websiteDesignAndDevelopment" },
+    { label: "Digital Marketing", path: "/branding" },
+    // { label: "SEO (Search Engine Optimization)", path: "/ecommerceWebsiteDesign" },
+    { label: "Creative Production & Animation", path: "/webApplication" },
+    
+   
+  ];

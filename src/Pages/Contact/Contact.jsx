@@ -1,9 +1,10 @@
 import React from 'react'
+import ContactUs from '../../Components/Contact Component/ContactUs/ContactUs'
 
 const Contact = () => {
   return (
     <div>
-        contact
+        <ContactUs/>
       
     </div>
   )

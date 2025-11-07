@@ -3,12 +3,18 @@ import Contact from "../Pages/Contact/Contact";
 import Home from "../Pages/Home/Home";
 import Portfolio from "../Pages/Portfolio/Portfolio";
 import Pricing from "../Pages/Pricing/Pricing";
-import Branding from "../Pages/Services/Branding/Branding";
-import EcommerceDesign from "../Pages/Services/EcommerceDesign/EcommerceDesign";
+import AIAutomation from "../Pages/Services/AIAutomation/AIAutomation";
+import CreativeProduction from "../Pages/Services/CreativeProduction/CreativeProduction";
+import DigitalMarketing from "../Pages/Services/DigitalMarketing/DigitalMarketing";
 import LogoDesign from "../Pages/Services/LogoDesign/LogoDesign";
-import WebApplication from "../Pages/Services/WebApplication/WebApplication";
-import WebsiteDesign from "../Pages/Services/WebsiteDesign/WebsiteDesign";
-import WordPress from "../Pages/Services/WordPress/WordPress";
+// import SEO from "../Pages/Services/SEO/SEO";
+import WebsiteDevelopment from "../Pages/Services/WebsiteDevelopment/WebsiteDevelopment";
+// import Branding from "../Pages/Services/Branding/Branding";
+// import EcommerceDesign from "../Pages/Services/EcommerceDesign/EcommerceDesign";
+// import LogoDesign from "../Pages/Services/LogoDesign/LogoDesign";
+// import WebApplication from "../Pages/Services/WebApplication/WebApplication";
+// import WebsiteDesign from "../Pages/Services/WebsiteDesign/WebsiteDesign";
+// import WordPress from "../Pages/Services/WordPress/WordPress";
 
 export const routes = [
     {
@@ -33,27 +39,27 @@ export const routes = [
     },
     {
         path:"/websiteDesignAndDevelopment",
-        element:<WebsiteDesign/> 
+        element:<WebsiteDevelopment/> 
     },
     {
-        path:"/wordpress",
-        element:<WordPress/> 
+        path:"/aiautomation",
+        element:<AIAutomation/> 
+    },
+    {
+        path:"/creativeproduction",
+        element:<CreativeProduction/> 
+    },
+    {
+        path:"/digitalMarketing",
+        element:<DigitalMarketing/> 
     },
     {
         path:"/logodesign",
         element:<LogoDesign/> 
     },
-    {
-        path:"/ecommerceWebsiteDesign",
-        element:<EcommerceDesign/> 
-    },
-    {
-        path:"/branding",
-        element:<Branding/> 
-    },
-    {
-        path:"/webApplication",
-        element:<WebApplication/> 
-    },
+    // {
+    //     path:"/seo",
+    //     element:<SEO/> 
+    // },
 
 ]

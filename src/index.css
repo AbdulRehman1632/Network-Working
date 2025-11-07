@@ -5,7 +5,7 @@
 }
 
 :root{
-  --primary-color:#2476a5;
+  --primary-color: #00ffc6;
   --bg-color:
   radial-gradient(circle at top left, #2476a55e 0%, transparent 40%),
   radial-gradient(circle at bottom right, rgba(36, 103, 180, 0.3) 0%, transparent 40%),
@@ -22,6 +22,11 @@
   src: url(../public/assets/fonts/Satoshi-Medium.otf);
 }
 
+@font-face {
+  font-family: deluxe;
+  src: url(../public/assets/fonts/Deluxe.otf);
+}
+
 body{
     background-color: black;
     
@@ -29,8 +34,15 @@ body{
 
 p,a,li,button,ul{
   font-family: satoshi !important;
+  /* font-family: deluxe !important; */
 }
 
-h1,h2,h3,h4,h5,h6{
+h5,h6{
   font-family: inter !important;
+  /* font-family: deluxe !important; */
+}
+
+
+h1,h2{
+  font-family: deluxe !important;
 }

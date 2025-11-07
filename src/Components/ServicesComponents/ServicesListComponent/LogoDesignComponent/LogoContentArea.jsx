@@ -1,6 +1,6 @@
 import React from 'react'
 
-const Branding = () => {
+const LogoContentArea = () => {
   return (
     <div>
       
@@ -8,4 +8,4 @@ const Branding = () => {
   )
 }
 
-export default Branding
+export default LogoContentArea
